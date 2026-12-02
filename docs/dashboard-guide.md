@@ -1,3 +1,7 @@
-﻿# Financial Dashboard
+﻿# docs: expand dashboard guide and metrics overview
 
-Document the FinTrack financial dashboard and its monthly financial overview.
+Documents total balance, income, expense summary cards, and recent transaction activity on the main dashboard.
+
+## Reference
+- Repository: `Rajesh065/FinTrack`
+- Primary Source: `index.html`
