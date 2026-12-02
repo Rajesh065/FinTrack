@@ -1,3 +1,7 @@
-﻿# Category Management
+﻿# docs: expand category management documentation
 
-Document financial transaction categories.
+Documents organizing income and expense categories and assigning transactions for spending breakdowns.
+
+## Reference
+- Repository: `Rajesh065/FinTrack`
+- Primary Source: `js/app.js`
