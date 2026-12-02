@@ -1,13 +1,7 @@
-﻿# FinTrack Project Overview
+﻿# docs: expand project overview documentation
 
-FinTrack is a client-side personal finance and expense tracking application.
+Overview of the FinTrack client-side personal finance tracker built with HTML5, CSS3, and vanilla JavaScript.
 
-## Main Features
-- Financial dashboard
-- Income and expense tracking
-- Custom categories
-- Multiple accounts
-- Monthly financial reports
-- Dark and light themes
-- JSON import and export
-- Browser-based data storage
+## Reference
+- Repository: `Rajesh065/FinTrack`
+- Primary Source: `README.md`
